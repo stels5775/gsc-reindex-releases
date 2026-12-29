@@ -73,7 +73,7 @@
 
 ## Контрольные суммы SHA-256
 
-- GSC-GitHub-Setup-2.3.0.1.exe — bf8fbc351bda4c59e8748ab7bedcc7a59bad6c97bc86d80f2ed969729a981cfe
+- GSC-GitHub-Setup-2.3.0.1.exe — 89e1c2325ded8d9495b5884e75b19f27a7ac0e5dcf27bd764ef5feae3966436a
 - desktop/gsc.zip — b87e7f9edc2f8117af5c6d7738adb4d0fe1651f1b448929ef8d9df7e29d129ab
 - desktop/gsc.zip.sig — e434dad4a578ac3bf837b12ff91628d8d433a62b45fdd0d9eb971647f3274b93
 - electron-v45.8.2-win32-x64.zip — 995589212d0daceb6e37e828dcc565765c343aba9bf2b7acbc4f912c8b1be3b3
