@@ -1,6 +1,37 @@
+# GSC Manager 2.5.0 для Windows x64
+
+[Скачать установщик Windows 2.5.0](https://raw.githubusercontent.com/stels5775/gsc-reindex-releases/main/GSC-Setup-2.5.0-Windows-x64.exe) · [Lite 2.5.0.3](https://raw.githubusercontent.com/stels5775/gsc-reindex-releases/main/desktop/gsc.zip) · [Подпись ZIP](https://raw.githubusercontent.com/stels5775/gsc-reindex-releases/main/desktop/gsc.zip.sig)
+
+## Установка и обновление
+
+1. Завершите активные задания или поставьте очереди на паузу. Сохраните работу в браузере и закройте GSC Manager и Chrome.
+2. Запустите установщик под тем же пользователем Windows. Для загрузки Electron понадобится интернет. Сохраните существующие профили и папку расширения.
+3. Откройте Chrome и GSC Manager. Для распакованного Lite используйте ту же папку. Если версия не сменилась, перезагрузите расширение на странице `chrome://extensions`. Устанавливать вторую копию в тот же профиль не нужно.
+4. В новом профиле подключите расширение по инструкции приложения. Выберите профиль и почту, проверьте статус «На связи» и список сайтов. Перед продолжением очереди сверьте её прогресс.
+
+Канал GitHub обновляет распакованный Lite. Экземпляры из Chrome Web Store получают обновления через магазин. Для обновления приложения нужен EXE. Встроенная проверка Windows сверяет подпись списка обновлений и контрольную сумму установщика. В корне репозитория сохранён прежний пакет расширения 2.2.1.
+
+## Что изменилось
+
+- На главной собраны состояние очередей, прогноз завершения, предупреждения и графики мониторинга.
+- Колокольчик открывает ленту профиля. Выберите события в «Автоматизация → Расписание». Если нужны только сообщения внутри приложения, выключите «Также показывать через Chrome» и сохраните настройки.
+- В «Данные GSC» доступны показатели по проекту и отдельным поддоменам, дневные графики, интервалы обновлений Google и отчёты о качестве. Охват зависит от наличия сохранённых замеров.
+- В новых заданиях можно использовать сохранённые ресурсы, проверять список поддоменов и указывать пути к Sitemap.
+- Встроенная инструкция обновлена. В списке почт показаны фотографии Google или инициалы.
+
+## Контрольные суммы SHA-256 для 2.5.0
+
+- `GSC-Setup-2.5.0-Windows-x64.exe` — `b1fd46bd185b0de2fd352834db935db26d15ec3095a3109347c26c05dfb86285`
+- `desktop/gsc.zip` — `27b758754c4d3388faf3e5dacfedd7c1b4bdc0d72a30d8d81d91de6c5a04cbd0`
+
+---
+
+<details>
+<summary>Архивная инструкция и контрольные суммы версии 2.3.1.1</summary>
+
 # GSC Manager 2.3.1.1 для Windows x64
 
-[Скачать установщик 2.3.1.1](https://raw.githubusercontent.com/stels5775/gsc-reindex-releases/main/GSC-Setup-2.3.1.1-Windows-x64.exe) · [Расширение Lite](https://raw.githubusercontent.com/stels5775/gsc-reindex-releases/main/desktop/gsc.zip) · [Подпись ZIP](https://raw.githubusercontent.com/stels5775/gsc-reindex-releases/main/desktop/gsc.zip.sig)
+[Скачать установщик 2.3.1.1](https://raw.githubusercontent.com/stels5775/gsc-reindex-releases/main/GSC-Setup-2.3.1.1-Windows-x64.exe) · [Расширение Lite](https://raw.githubusercontent.com/stels5775/gsc-reindex-releases/861fb788d7881e37b305b02d7d5ac97d7455d66c/desktop/gsc.zip) · [Подпись ZIP](https://raw.githubusercontent.com/stels5775/gsc-reindex-releases/861fb788d7881e37b305b02d7d5ac97d7455d66c/desktop/gsc.zip.sig)
 
 **Для обновления приложения запустите EXE.** Автообновление заменяет только расширение. В корне репозитория сохранена прежняя ветка 2.2.1, файлы Lite находятся в папке desktop. Для работы не нужны Python, SEO Ops Agent и отдельная установка Node.js.
 
@@ -109,3 +140,5 @@ EXE для Windows x64 проверяет наличие .NET Framework 4.8 ил
 - desktop/gsc.zip.sig — 380793f48d94adce773d044d155e5c622dfab0aa7a140adc5b3094a534a85551
 - GSC-GitHub-Setup-2.3.1.1.exe — c93bdf00a79c9cc6719154d2c37d99b795fe7e948815cb08e7b2ef03d20b4069
 - electron-v45.8.2-win32-x64.zip — 995589212d0daceb6e37e828dcc565765c343aba9bf2b7acbc4f912c8b1be3b3
+
+</details>
